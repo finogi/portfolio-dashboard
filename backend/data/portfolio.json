@@ -1,0 +1,211 @@
+[
+  {
+    "stockName": "HDFC Bank",
+    "sector": "Financial",
+    "purchasePrice": 1490,
+    "quantity": 50,
+    "exchange": "NSE",
+    "symbol": "HDFCBANK.NS"
+  },
+  {
+    "stockName": "Bajaj Finance",
+    "sector": "Financial",
+    "purchasePrice": 6466,
+    "quantity": 15,
+    "exchange": "NSE",
+    "symbol": "BAJFINANCE.NS"
+  },
+  {
+    "stockName": "ICICI Bank",
+    "sector": "Financial",
+    "purchasePrice": 780,
+    "quantity": 84,
+    "exchange": "NSE",
+    "symbol": "ICICIBANK.NS"
+  },
+  {
+    "stockName": "Bajaj Housing",
+    "sector": "Financial",
+    "purchasePrice": 130,
+    "quantity": 504,
+    "exchange": "BSE",
+    "symbol": "544252.BO"
+  },
+  {
+    "stockName": "Savani Financials",
+    "sector": "Financial",
+    "purchasePrice": 24,
+    "quantity": 1080,
+    "exchange": "BSE",
+    "symbol": "511577.BO"
+  },
+
+  {
+  "stockName": "Affle India",
+  "sector": "Technology",
+  "purchasePrice": 1150,
+  "quantity": 20,
+  "exchange": "NSE",
+  "symbol": "AFFLE.NS"
+},
+{
+  "stockName": "LTIMindtree",
+  "sector": "Technology",
+  "purchasePrice": 4800,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "LTIM.NS"
+},
+{
+  "stockName": "KPIT Technologies",
+  "sector": "Technology",
+  "purchasePrice": 850,
+  "quantity": 50,
+  "exchange": "NSE",
+  "symbol": "KPITTECH.NS"
+},
+{
+  "stockName": "Tata Technologies",
+  "sector": "Technology",
+  "purchasePrice": 1050,
+  "quantity": 30,
+  "exchange": "NSE",
+  "symbol": "TATATECH.NS"
+},
+{
+  "stockName": "BLS E-Services",
+  "sector": "Technology",
+  "purchasePrice": 240,
+  "quantity": 100,
+  "exchange": "NSE",
+  "symbol": "BLSE.NS"
+},
+{
+  "stockName": "Tanla Platforms",
+  "sector": "Technology",
+  "purchasePrice": 720,
+  "quantity": 40,
+  "exchange": "NSE",
+  "symbol": "TANLA.NS"
+},
+{
+  "stockName": "DMart",
+  "sector": "Consumer",
+  "purchasePrice": 3900,
+  "quantity": 5,
+  "exchange": "NSE",
+  "symbol": "DMART.NS"
+},
+{
+  "stockName": "Tata Consumer",
+  "sector": "Consumer",
+  "purchasePrice": 950,
+  "quantity": 30,
+  "exchange": "NSE",
+  "symbol": "TATACONSUM.NS"
+},
+{
+  "stockName": "Pidilite",
+  "sector": "Consumer",
+  "purchasePrice": 2700,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "PIDILITIND.NS"
+},
+{
+  "stockName": "Tata Power",
+  "sector": "Power",
+  "purchasePrice": 240,
+  "quantity": 100,
+  "exchange": "NSE",
+  "symbol": "TATAPOWER.NS"
+},
+{
+  "stockName": "KPI Green Energy",
+  "sector": "Power",
+  "purchasePrice": 1150,
+  "quantity": 20,
+  "exchange": "NSE",
+  "symbol": "KPIGREEN.NS"
+},
+{
+  "stockName": "Suzlon",
+  "sector": "Power",
+  "purchasePrice": 38,
+  "quantity": 500,
+  "exchange": "NSE",
+  "symbol": "SUZLON.NS"
+},
+{
+  "stockName": "Gensol Engineering",
+  "sector": "Power",
+  "purchasePrice": 1450,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "GENSOL.NS"
+},
+{
+  "stockName": "Hariom Pipes",
+  "sector": "Pipes",
+  "purchasePrice": 720,
+  "quantity": 30,
+  "exchange": "NSE",
+  "symbol": "HARIOMPIPE.NS"
+},
+{
+  "stockName": "Astral",
+  "sector": "Pipes",
+  "purchasePrice": 1950,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "ASTRAL.NS"
+},
+{
+  "stockName": "Polycab",
+  "sector": "Pipes",
+  "purchasePrice": 5100,
+  "quantity": 5,
+  "exchange": "NSE",
+  "symbol": "POLYCAB.NS"
+},
+{
+  "stockName": "Clean Science",
+  "sector": "Others",
+  "purchasePrice": 1450,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "CLEAN.NS"
+},
+{
+  "stockName": "Deepak Nitrite",
+  "sector": "Others",
+  "purchasePrice": 2200,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "DEEPAKNTR.NS"
+},
+{
+  "stockName": "Fine Organic",
+  "sector": "Others",
+  "purchasePrice": 4600,
+  "quantity": 5,
+  "exchange": "NSE",
+  "symbol": "FINEORG.NS"
+},
+{
+  "stockName": "Gravita",
+  "sector": "Others",
+  "purchasePrice": 1650,
+  "quantity": 10,
+  "exchange": "NSE",
+  "symbol": "GRAVITA.NS"
+},
+{
+  "stockName": "SBI Life",
+  "sector": "Others",
+  "purchasePrice": 1350,
+  "quantity": 15,
+  "exchange": "NSE",
+  "symbol": "SBILIFE.NS"
+}
+]
